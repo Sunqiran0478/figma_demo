@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_wire_reviews",
+  "info": {
+    "displayName": "评价区"
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "title2": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "text"
+    }
+  }
+}

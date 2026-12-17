@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_wire_card2",
+  "info": {
+    "displayName": "车型卡片 2"
+  },
+  "attributes": {
+    "button": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "price": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

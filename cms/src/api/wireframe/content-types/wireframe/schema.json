@@ -1,0 +1,114 @@
+{
+  "kind": "singleType",
+  "collectionName": "wireframes",
+  "info": {
+    "singularName": "wireframe",
+    "pluralName": "wireframes",
+    "displayName": "线框首页"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "navigation": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.navigation"
+    },
+    "hero": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.hero"
+    },
+    "searchBox": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.search-box"
+    },
+    "process": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.process"
+    },
+    "catalogue": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.catalogue"
+    },
+    "card1": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card1"
+    },
+    "card2": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card2"
+    },
+    "card3": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card3"
+    },
+    "card4": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card4"
+    },
+    "card5": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card5"
+    },
+    "card6": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card6"
+    },
+    "card7": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card7"
+    },
+    "card8": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.card8"
+    },
+    "benefits": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.benefits"
+    },
+    "ads": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.ads"
+    },
+    "reviews": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.reviews"
+    },
+    "review1": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.review1"
+    },
+    "review2": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.review2"
+    },
+    "review3": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.review3"
+    },
+    "footer": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wire.footer"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "collectionName": "components_wire_footer",
+  "info": {
+    "displayName": "页脚"
+  },
+  "attributes": {
+    "copyright": {
+      "type": "string"
+    },
+    "terms": {
+      "type": "string"
+    },
+    "privacy": {
+      "type": "string"
+    },
+    "socialLink": {
+      "type": "string"
+    },
+    "socialLink2": {
+      "type": "string"
+    },
+    "socialLink3": {
+      "type": "string"
+    },
+    "socialLink4": {
+      "type": "string"
+    },
+    "socials": {
+      "type": "string"
+    },
+    "communityLink": {
+      "type": "string"
+    },
+    "communityLink2": {
+      "type": "string"
+    },
+    "communityLink3": {
+      "type": "string"
+    },
+    "communityLink4": {
+      "type": "string"
+    },
+    "community": {
+      "type": "string"
+    },
+    "aboutLink": {
+      "type": "string"
+    },
+    "aboutLink2": {
+      "type": "string"
+    },
+    "aboutLink3": {
+      "type": "string"
+    },
+    "aboutLink4": {
+      "type": "string"
+    },
+    "about": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "text"
+    },
+    "logo": {
+      "type": "string"
+    }
+  }
+}

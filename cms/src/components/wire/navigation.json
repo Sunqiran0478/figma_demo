@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_wire_navigation",
+  "info": {
+    "displayName": "顶部导航"
+  },
+  "attributes": {
+    "logo": {
+      "type": "string"
+    },
+    "home": {
+      "type": "string"
+    },
+    "how": {
+      "type": "string"
+    },
+    "rental": {
+      "type": "string"
+    },
+    "why": {
+      "type": "string"
+    },
+    "testimonial": {
+      "type": "string"
+    },
+    "register": {
+      "type": "string"
+    },
+    "login": {
+      "type": "string"
+    }
+  }
+}

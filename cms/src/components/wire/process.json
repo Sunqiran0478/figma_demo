@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_wire_process",
+  "info": {
+    "displayName": "流程"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "stepOne": {
+      "type": "string"
+    },
+    "bodyOne": {
+      "type": "text"
+    },
+    "intro": {
+      "type": "text"
+    },
+    "stepTwo": {
+      "type": "string"
+    },
+    "bodyTwo": {
+      "type": "text"
+    },
+    "stepThree": {
+      "type": "string"
+    },
+    "bodyThree": {
+      "type": "text"
+    }
+  }
+}

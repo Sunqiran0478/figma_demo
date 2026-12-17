@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_wire_benefits",
+  "info": {
+    "displayName": "服务优势"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "text"
+    },
+    "first": {
+      "type": "string"
+    },
+    "firstText": {
+      "type": "text"
+    },
+    "second": {
+      "type": "string"
+    },
+    "secondText": {
+      "type": "text"
+    },
+    "third": {
+      "type": "string"
+    },
+    "thirdText": {
+      "type": "text"
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

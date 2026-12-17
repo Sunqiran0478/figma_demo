@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_wire_catalogue",
+  "info": {
+    "displayName": "车型区"
+  },
+  "attributes": {
+    "more": {
+      "type": "string"
+    },
+    "total": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "tabOne": {
+      "type": "string"
+    },
+    "tabTwo": {
+      "type": "string"
+    },
+    "tabThree": {
+      "type": "string"
+    },
+    "tabFour": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "navigation": {
+    "logo": "Logo",
+    "home": "Home",
+    "how": "How it Work",
+    "rental": "Rental Detals",
+    "why": "Why Choose Us",
+    "testimonial": "Testimonial",
+    "register": "Register",
+    "login": "Log In"
+  },
+  "hero": {
+    "booking": "Booking Now",
+    "more": "See all cars",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation",
+    "headline": "Lorem Ipsum Neque porro qui dolorem",
+    "eyebrow": "Neque porro quisquam est qui dolorem ipsum quia"
+  },
+  "searchBox": {
+    "pickup": "Pick - Up",
+    "cityLabel": "Locations",
+    "city": "Select your city",
+    "dateLabel": "Date",
+    "dateHint": "Select your date",
+    "timeLabel": "Time",
+    "timeHint": "Select your time",
+    "dropoff": "Drop - Off",
+    "returnLocation": "Locations",
+    "returnCity": "Select your city",
+    "returnDate": "Date",
+    "returnDateHint": "Select your date",
+    "returnTime": "Time",
+    "returnTimeHint": "Select your time",
+    "search": "Search"
+  },
+  "process": {
+    "heading": "Lorem Ipsum passage",
+    "stepOne": "Choose Location",
+    "bodyOne": "Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.",
+    "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+    "stepTwo": "Pick-up Date",
+    "bodyTwo": "Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis.",
+    "stepThree": "Book your car",
+    "bodyThree": "Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices, orci vitae convallis mattis."
+  },
+  "catalogue": {
+    "more": "Show more car",
+    "total": "120 Car",
+    "title": "Lorem ipsum dolor sit amet",
+    "subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+    "tabOne": "Popular",
+    "tabTwo": "Large Car",
+    "tabThree": "Small Car",
+    "tabFour": "Exclusive Car"
+  },
+  "card1": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "card2": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "card3": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "card4": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "card5": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "card6": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "card7": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "card8": {
+    "button": "Rent Now",
+    "title": "All New Rush",
+    "price": "$72.00/",
+    "unit": "day"
+  },
+  "benefits": {
+    "heading": "Lorem ipsum dolor sit",
+    "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore e",
+    "first": "Customer Support",
+    "firstText": "Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices.",
+    "second": "Best Price Guarantted",
+    "secondText": "Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices.",
+    "third": "Many Location",
+    "thirdText": "Aliquam erat volutpat. Integer malesuada turpis id fringilla suscipit. Maecenas ultrices."
+  },
+  "ads": {},
+  "reviews": {
+    "title": "Trusted by Thousands of",
+    "title2": "Happy Customer",
+    "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut lab"
+  },
+  "review1": {
+    "name": "Viezh Robert",
+    "location": "Warsaw, Poland",
+    "quote": "“Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best”.",
+    "score": "4.5"
+  },
+  "review2": {
+    "name": "Viezh Robert",
+    "location": "Warsaw, Poland",
+    "quote": "“Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best”.",
+    "score": "4.5"
+  },
+  "review3": {
+    "name": "Viezh Robert",
+    "location": "Warsaw, Poland",
+    "quote": "“Wow... I am very happy to use this VPN, it turned out to be more than my expectations and so far there have been no problems. LaslesVPN always the best”.",
+    "score": "4.5"
+  },
+  "footer": {
+    "copyright": "©2022 Company Name. All rights reserved",
+    "terms": "Terms & Condition",
+    "privacy": "Privacy & Policy",
+    "socialLink": "Discord",
+    "socialLink2": "Instagram",
+    "socialLink3": "Twitter",
+    "socialLink4": "Facebook",
+    "socials": "Socials",
+    "communityLink": "Events",
+    "communityLink2": "Blog",
+    "communityLink3": "Podcast",
+    "communityLink4": "Invite a friend",
+    "community": "Community",
+    "aboutLink": "How it works",
+    "aboutLink2": "Featured",
+    "aboutLink3": "Partnership",
+    "aboutLink4": "Bussiness Relation",
+    "about": "About",
+    "intro": "Our vision is to provide convenience and help increase your sales business.",
+    "logo": "Logo"
+  }
+}

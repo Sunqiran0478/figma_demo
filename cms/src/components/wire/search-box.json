@@ -1,0 +1,53 @@
+{
+  "collectionName": "components_wire_searchbox",
+  "info": {
+    "displayName": "取还车表单"
+  },
+  "attributes": {
+    "pickup": {
+      "type": "string"
+    },
+    "cityLabel": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "dateLabel": {
+      "type": "string"
+    },
+    "dateHint": {
+      "type": "string"
+    },
+    "timeLabel": {
+      "type": "string"
+    },
+    "timeHint": {
+      "type": "string"
+    },
+    "dropoff": {
+      "type": "string"
+    },
+    "returnLocation": {
+      "type": "string"
+    },
+    "returnCity": {
+      "type": "string"
+    },
+    "returnDate": {
+      "type": "string"
+    },
+    "returnDateHint": {
+      "type": "string"
+    },
+    "returnTime": {
+      "type": "string"
+    },
+    "returnTimeHint": {
+      "type": "string"
+    },
+    "search": {
+      "type": "string"
+    }
+  }
+}

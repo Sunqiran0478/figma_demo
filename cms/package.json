@@ -1,0 +1,1 @@
+{"name":"roam-cms","version":"1.0.0","private":true,"scripts":{"build":"strapi build","start":"strapi start","develop":"strapi develop"},"dependencies":{"@strapi/strapi":"5.67.0","mysql2":"3.27.0","react":"18.3.1","react-dom":"18.3.1","react-router-dom":"6.30.3","styled-components":"6.1.19"},"engines":{"node":">=22 <25"}}

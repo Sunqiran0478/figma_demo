@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_wire_review3",
+  "info": {
+    "displayName": "评价 3"
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "quote": {
+      "type": "text"
+    },
+    "score": {
+      "type": "string"
+    }
+  }
+}
